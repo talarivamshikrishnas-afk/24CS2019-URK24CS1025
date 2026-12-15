@@ -1,24 +1,14 @@
-\# Experiment 1 – Git Essentials
+&#x20;Experiment 1 – Git Essentials
 
 
 
-\*\*Course:\*\* DevOps Laboratory
+
+
+Name:TALARI S VAMSHI KRISHNA
 
 
 
-\*\*Course Code:\*\* 24CS2019
-
-
-
-\*\*Experiment Number:\*\* 1
-
-
-
-\*\*Name:\*\* TALARI S VAMSHI KRISHNA
-
-
-
-\*\*Register Number:\*\* URK24CS1025
+Register Number: URK24CS1025
 
 
 
@@ -48,7 +38,22 @@ To understand and implement Git version control operations by creating a GitHub 
 
 
 
-\## Result
+Result
 
 Successfully performed basic Git version control operations.
+
+
+&#x20;Feature Update
+
+
+
+\- Created a feature-update branch.
+
+\- Modified the README.md file.
+
+\- Used Git diff to view the changes.
+
+\- Committed the updated file.
+
+\- Pushed the feature branch to GitHub.
 
